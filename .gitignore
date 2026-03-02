@@ -1,0 +1,23 @@
+常用内容
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.python_history
+
+# Jupyter 笔记缓存
+.ipynb_checkpoints/
+*.ipynb~
+
+# 模型文件（如果文件太大，建议不上传，可注释掉）
+*.pth
+*.ckpt
+
+# 数据文件（大文件建议用 Git LFS，或不上传）
+data/
+mnist_100_images/
+
+# 系统文件
+.DS_Store
+*.log
